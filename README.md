@@ -6,7 +6,7 @@
 
 **Plan your salary, track spending and manage monthly commitments in Egyptian pounds.**
 
-[**Download the stable Android APK · v2.2.1**](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.2.1/Massrofi-v2.2.1-release.apk) &nbsp; · &nbsp; [Verify SHA-256](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.2.1/SHA256SUMS.txt) &nbsp; · &nbsp; [Latest release](https://github.com/Jenzo0/Massrofi-Releases/releases/latest)
+[**Download the stable Android APK · v2.3.0**](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.3.0/Massrofi-v2.3.0-release.apk) &nbsp; · &nbsp; [Verify SHA-256](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.3.0/SHA256SUMS.txt) &nbsp; · &nbsp; [Latest release](https://github.com/Jenzo0/Massrofi-Releases/releases/latest)
 
 Android 7.0+ &nbsp; · &nbsp; Arabic interface &nbsp; · &nbsp; EGP &nbsp; · &nbsp; Developed by **Jenzo**
 
@@ -18,12 +18,12 @@ Massrofi is an offline personal finance app for Android built for everyday life 
 
 ## Inside Massrofi
 
-A preview of the upcoming 2.3.0 interface. The download above is the current stable release. Screenshots use a clean Android emulator and illustrative amounts.
+Version 2.3.0 adds manual wallet balances, clearer save confirmations and four themes. Switch between Mint Light, Emerald Light, Emerald Night and Navy Champagne from Appearance in Settings. Screenshots use a clean Android emulator and illustrative amounts.
 
 <p align="center">
-  <img width="31%" src="media/dashboard.png" alt="Arabic budget dashboard in Emerald Night with income, expenses and savings" />
+  <img width="31%" src="media/dashboard.png" alt="Arabic budget dashboard in Navy Champagne with income, expenses and savings" />
   <img width="31%" src="media/wallets.png" alt="Egyptian bank and mobile wallet tracker with CSV statement import" />
-  <img width="31%" src="media/appearance.png" alt="Massrofi theme selector with MiSans Arabic, Mint Light and Emerald styles" />
+  <img width="31%" src="media/appearance.png" alt="Arabic appearance settings with four themes including Navy Champagne" />
 </p>
 
 ## Budgeting tools for Egypt
@@ -38,11 +38,11 @@ A preview of the upcoming 2.3.0 interface. The download above is the current sta
 
 Keep manual balance snapshots for Vodafone Cash, Orange Cash, Etisalat Cash and wallets from CIB, NBE, Banque Misr, ALEXBANK and QNB. Select a saved wallet when entering a ledger transaction. Monthly wallet activity is separate from your manually entered balance.
 
-In version 2.2.1, the sample account balances are simulated. Do not use them to track real funds. Massrofi does not connect to a bank or move money. Never enter a card number, bank password or one-time code.
+Older simulated accounts stay hidden. Enter the actual balance of each wallet you want to track. Massrofi does not connect to a bank or move money. Never enter a card number, bank password or one-time code.
 
 ## Install and update
 
-1. [Download Massrofi for Android](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.2.1/Massrofi-v2.2.1-release.apk). Open the APK and confirm installation. If prompted, allow installation from the app you used to download it.
+1. [Download Massrofi for Android](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.3.0/Massrofi-v2.3.0-release.apk). Open the APK and confirm installation. If prompted, allow installation from the app you used to download it.
 2. Enter your salary or restore a password-protected backup. Keep your backup password in a separate safe place.
 3. The official app checks for stable releases on startup and daily when online. To check manually, open **More → Settings → GitHub updates**. Android asks you to confirm installation.
 
@@ -61,7 +61,7 @@ Certificate SHA-256
 
 <code>e12b274e833c6a8d70a3db7e932df34d248f5b9e0642d6f6f8ffef669ecd63aa</code>
 
-The [download checksum](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.2.1/SHA256SUMS.txt) identifies this specific APK. The certificate fingerprint above identifies the signer across releases.
+The [download checksum](https://github.com/Jenzo0/Massrofi-Releases/releases/download/v2.3.0/SHA256SUMS.txt) identifies this specific APK. The certificate fingerprint above identifies the signer across releases.
 
 </details>
 
