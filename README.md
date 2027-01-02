@@ -22,10 +22,10 @@ Use the four tabs at the bottom to move between tasks. Tap **+** from any sectio
 
 | Tab | What you can do |
 | --- | --- |
-| Home · الرئيسية | See your recorded balance across all months, the amount left after this month’s commitments, a daily estimate, the next three dates and the last five entries. |
-| Accounts · حساباتي | Search and filter transactions, choose where your salary goes, compare spending, import a bank statement or record a transfer. |
-| Commitments · الالتزامات | Open a calendar entry to manage its debt, installment, savings circle, subscription or bill. |
-| Planning · التخطيط | Set category limits, allocate your salary, track goals, view analytics, export reports and open the financial adviser. |
+| Home | See your recorded balance across all months, the amount left after this month’s commitments, a daily estimate, the next three dates and the last five entries. |
+| Accounts | Search and filter transactions, choose where your salary goes, compare spending, import a bank statement or record a transfer. |
+| Commitments | Open a calendar entry to manage its debt, installment, savings circle, subscription or bill. |
+| Planning | Set category limits, allocate your salary, track goals, view analytics, export reports and open the financial adviser. |
 
 Tap the Massrofi logo on Home to find settings, notifications, security, backups, updates and app information.
 
